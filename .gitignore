@@ -1,0 +1,9 @@
+# Dataset and trained models are rebuilt locally (see README)
+data/
+models/artifacts/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+.python-version
